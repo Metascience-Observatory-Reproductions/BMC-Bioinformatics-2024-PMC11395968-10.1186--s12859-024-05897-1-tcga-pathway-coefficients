@@ -1,0 +1,125 @@
+table,page,row,KEGG Pathway,column,generator,draw,map,published,generated,diff
+S17,40,1,TGF-beta signaling,β1,R set.seed(12),283,5*z,-0.760,-0.7599717362380531,-2.83e-05
+S17,40,1,TGF-beta signaling,β2,R set.seed(12),284,5*z,5.686,5.686406210389787,-4.06e-04
+S17,40,2,MAPK signaling,β1,R set.seed(12),288,5*z,-4.410,-4.4096437309946355,-3.56e-04
+S17,40,2,MAPK signaling,β2,R set.seed(12),289,5*z,4.726,4.726440365672132,-4.40e-04
+S17,40,3,ECM-receptor interaction,β1,R set.seed(12),290,5*z,0.488,0.48825924357382466,-2.59e-04
+S17,40,3,ECM-receptor interaction,β2,R set.seed(12),291,5*z,-14.688,-14.687814213555114,-1.86e-04
+S17,40,4,adherens junction,β1,R set.seed(12),292,5*z,-0.101,-0.10137547558388034,3.75e-04
+S17,40,4,adherens junction,β2,R set.seed(12),293,5*z,1.950,1.9503585168405946,-3.59e-04
+S17,40,5,mTOR signaling,β1,R set.seed(12),294,5*z,-9.715,-9.714552267257373,-4.48e-04
+S17,40,5,mTOR signaling,β2,R set.seed(12),295,5*z,-3.191,-3.1907832104268885,-2.17e-04
+S17,40,6,PPAR signaling,β1,R set.seed(12),296,5*z,-1.538,-1.5383322508924848,3.32e-04
+S17,40,6,PPAR signaling,β2,R set.seed(12),297,5*z,3.649,3.648590203768916,4.10e-04
+S26,46,1,Wnt signaling,β1,NumPy RandomState(42),20,-10 + 15*u,-0.822,-0.8222065791643072,2.07e-04
+S26,46,1,Wnt signaling,β2,NumPy RandomState(42),40,-10 + 15*u,-8.169,-8.169426477328317,4.26e-04
+S26,46,2,TGF-beta signaling,β1,NumPy RandomState(42),21,-10 + 15*u,-7.908,-7.907592090219373,-4.08e-04
+S26,46,2,TGF-beta signaling,β2,NumPy RandomState(42),41,-10 + 15*u,-2.572,-2.5723463483309477,3.46e-04
+S26,46,3,JAK-STAT signaling,β1,NumPy RandomState(42),22,-10 + 15*u,-5.618,-5.6178302719717275,-1.70e-04
+S26,46,3,JAK-STAT signaling,β2,NumPy RandomState(42),42,-10 + 15*u,-9.484,-9.484172183271724,1.72e-04
+S26,46,4,MAPK signaling,β1,NumPy RandomState(42),23,-10 + 15*u,-4.505,-4.504572350594625,-4.28e-04
+S26,46,4,MAPK signaling,β2,NumPy RandomState(42),43,-10 + 15*u,3.640,3.639806031181731,1.94e-04
+S26,46,5,ECM-receptor interaction,β1,NumPy RandomState(42),24,-10 + 15*u,-3.159,-3.1589502367444613,-4.98e-05
+S26,46,5,ECM-receptor interaction,β2,NumPy RandomState(42),44,-10 + 15*u,-6.118,-6.118300275999746,3.00e-04
+S26,46,6,cytokine-cytokine receptor interaction,β1,NumPy RandomState(42),25,-10 + 15*u,1.778,1.7776394208952038,3.61e-04
+S26,46,6,cytokine-cytokine receptor interaction,β2,NumPy RandomState(42),45,-10 + 15*u,-0.062,-0.06216573469026976,1.66e-04
+S26,46,7,focal adhesion,β1,NumPy RandomState(42),26,-10 + 15*u,-7.005,-7.004893267624604,-1.07e-04
+S26,46,7,focal adhesion,β2,NumPy RandomState(42),46,-10 + 15*u,-5.324,-5.324333858658836,3.34e-04
+S26,46,8,adherens junction,β1,NumPy RandomState(42),27,-10 + 15*u,-2.286,-2.2864834237958256,4.83e-04
+S26,46,8,adherens junction,β2,NumPy RandomState(42),47,-10 + 15*u,-2.199,-2.198979682332838,-2.03e-05
+S26,46,9,mTOR signaling,β1,NumPy RandomState(42),28,-10 + 15*u,-1.114,-1.1137814670693622,-2.19e-04
+S26,46,9,mTOR signaling,β2,NumPy RandomState(42),48,-10 + 15*u,-1.799,-1.7993458098508057,3.46e-04
+S26,46,10,PPAR signaling,β1,NumPy RandomState(42),29,-10 + 15*u,-9.303,-9.303243809200033,2.44e-04
+S26,46,10,PPAR signaling,β2,NumPy RandomState(42),49,-10 + 15*u,-7.227,-7.2271831671170945,1.83e-04
+S26,46,11,VEGF signaling,β1,NumPy RandomState(42),30,-10 + 15*u,-0.887,-0.8868272214784252,-1.73e-04
+S26,46,11,VEGF signaling,β2,NumPy RandomState(42),50,-10 + 15*u,4.544,4.543769416468379,2.31e-04
+S26,46,12,apoptosis,β1,NumPy RandomState(42),31,-10 + 15*u,-7.442,-7.442138144690627,1.38e-04
+S26,46,12,apoptosis,β2,NumPy RandomState(42),51,-10 + 15*u,1.627,1.6269923504167174,7.65e-06
+S26,46,13,p53 signaling,β1,NumPy RandomState(42),32,-10 + 15*u,-9.024,-9.024226105220807,2.26e-04
+S26,46,13,p53 signaling,β2,NumPy RandomState(42),52,-10 + 15*u,4.092,4.092484123462837,-4.84e-04
+S26,46,14,cell cycle,β1,NumPy RandomState(42),38,-10 + 15*u,0.263,0.2634953976823535,-4.95e-04
+S26,46,14,cell cycle,β2,NumPy RandomState(42),58,-10 + 15*u,-9.322,-9.32159066634193,-4.09e-04
+S27,47,1,Wnt signaling,β1,NumPy RandomState(42),60,-10 + 15*u,-4.170,-4.1698406546577695,-1.59e-04
+S27,47,1,Wnt signaling,β2,NumPy RandomState(42),80,-10 + 15*u,2.947,2.946551388133903,4.49e-04
+S27,47,2,TGF-beta signaling,β1,NumPy RandomState(42),61,-10 + 15*u,-5.930,-5.929764523391562,-2.35e-04
+S27,47,2,TGF-beta signaling,β2,NumPy RandomState(42),81,-10 + 15*u,-0.651,-0.6505280975866317,-4.72e-04
+S27,47,3,JAK-STAT signaling,β1,NumPy RandomState(42),62,-10 + 15*u,2.431,2.4310626372789397,-6.26e-05
+S27,47,3,JAK-STAT signaling,β2,NumPy RandomState(42),82,-10 + 15*u,-5.037,-5.036529627210262,-4.70e-04
+S27,47,4,MAPK signaling,β1,NumPy RandomState(42),63,-10 + 15*u,-4.649,-4.6487000995961605,-3.00e-04
+S27,47,4,MAPK signaling,β2,NumPy RandomState(42),83,-10 + 15*u,-9.047,-9.046624745709645,-3.75e-04
+S27,47,5,ECM-receptor interaction,β1,NumPy RandomState(42),64,-10 + 15*u,-5.786,-5.785982354689288,-1.76e-05
+S27,47,5,ECM-receptor interaction,β2,NumPy RandomState(42),84,-10 + 15*u,-5.335,-5.335265174265067,2.65e-04
+S27,47,6,cytokine-cytokine receptor interaction,β1,NumPy RandomState(42),65,-10 + 15*u,-1.860,-1.8595587526262722,-4.41e-04
+S27,47,6,cytokine-cytokine receptor interaction,β2,NumPy RandomState(42),85,-10 + 15*u,-5.122,-5.122250169598795,2.50e-04
+S27,47,7,focal adhesion,β1,NumPy RandomState(42),66,-10 + 15*u,-7.886,-7.88613662537856,1.37e-04
+S27,47,7,focal adhesion,β2,NumPy RandomState(42),86,-10 + 15*u,0.944,0.9440926750709604,-9.27e-05
+S27,47,8,adherens junction,β1,NumPy RandomState(42),67,-10 + 15*u,2.033,2.0329547113105946,4.53e-05
+S27,47,8,adherens junction,β2,NumPy RandomState(42),87,-10 + 15*u,-0.437,-0.4366379296718037,-3.62e-04
+S27,47,9,mTOR signaling,β1,NumPy RandomState(42),68,-10 + 15*u,-8.882,-8.881740344803438,-2.60e-04
+S27,47,9,mTOR signaling,β2,NumPy RandomState(42),88,-10 + 15*u,3.308,3.3081911386448972,-1.91e-04
+S27,47,10,PPAR signaling,β1,NumPy RandomState(42),69,-10 + 15*u,4.803,4.80330404900776,-3.04e-04
+S27,47,10,PPAR signaling,β2,NumPy RandomState(42),89,-10 + 15*u,-2.917,-2.9167761225707602,-2.24e-04
+S27,47,11,VEGF signaling,β1,NumPy RandomState(42),70,-10 + 15*u,1.584,1.5836715394498615,3.28e-04
+S27,47,11,VEGF signaling,β2,NumPy RandomState(42),90,-10 + 15*u,-8.206,-8.206086310925475,8.63e-05
+S27,47,12,apoptosis,β1,NumPy RandomState(42),71,-10 + 15*u,-7.019,-7.019264776987414,2.65e-04
+S27,47,12,apoptosis,β2,NumPy RandomState(42),91,-10 + 15*u,0.699,0.6986718083449244,3.28e-04
+S27,47,13,p53 signaling,β1,NumPy RandomState(42),72,-10 + 15*u,-9.917,-9.917168243145964,1.68e-04
+S27,47,13,p53 signaling,β2,NumPy RandomState(42),92,-10 + 15*u,1.412,1.4117757292534616,2.24e-04
+S27,47,14,cell cycle,β1,NumPy RandomState(42),73,-10 + 15*u,2.232,2.231921426822513,7.86e-05
+S27,47,14,cell cycle,β2,NumPy RandomState(42),93,-10 + 15*u,-1.581,-1.5808420364575557,-1.58e-04
+S29,49,1,Wnt signaling,β1,NumPy RandomState(42),2,-5 + 15*u,5.980,5.9799091271710765,9.09e-05
+S29,49,1,Wnt signaling,β2,NumPy RandomState(42),3,-5 + 15*u,3.980,3.979877262955549,1.23e-04
+S29,49,2,TGF-beta signaling,β1,NumPy RandomState(42),4,-5 + 15*u,-2.660,-2.659720393363452,-2.80e-04
+S29,49,2,TGF-beta signaling,β2,NumPy RandomState(42),5,-5 + 15*u,-2.660,-2.6600821949569604,8.22e-05
+S29,49,3,JAK-STAT signaling,β1,NumPy RandomState(42),6,-5 + 15*u,-4.129,-4.128745817477008,-2.54e-04
+S29,49,3,JAK-STAT signaling,β2,NumPy RandomState(42),7,-5 + 15*u,7.993,7.992642186624028,3.58e-04
+S29,49,4,MAPK signaling,β1,NumPy RandomState(42),8,-5 + 15*u,4.017,4.016725176148132,2.75e-04
+S29,49,4,MAPK signaling,β2,NumPy RandomState(42),9,-5 + 15*u,5.621,5.6210886669406825,-8.87e-05
+S29,49,5,ECM-receptor interaction,β1,NumPy RandomState(42),10,-5 + 15*u,-4.691,-4.691232585562963,2.33e-04
+S29,49,5,ECM-receptor interaction,β2,NumPy RandomState(42),11,-5 + 15*u,9.549,9.548647782429915,3.52e-04
+S29,49,6,cytokine-cytokine receptor interaction,β1,NumPy RandomState(42),12,-5 + 15*u,7.487,7.486639612006327,3.60e-04
+S29,49,6,cytokine-cytokine receptor interaction,β2,NumPy RandomState(42),13,-5 + 15*u,-1.815,-1.814913339825858,-8.67e-05
+S29,49,7,focal adhesion,β1,NumPy RandomState(42),14,-5 + 15*u,-2.273,-2.272625491893491,-3.75e-04
+S29,49,7,focal adhesion,β2,NumPy RandomState(42),15,-5 + 15*u,-2.249,-2.2489323521984925,-6.76e-05
+S29,49,8,adherens junction,β1,NumPy RandomState(42),16,-5 + 15*u,-0.436,-0.4363663556069337,3.66e-04
+S29,49,8,adherens junction,β2,NumPy RandomState(42),17,-5 + 15*u,2.871,2.871346474483568,-3.46e-04
+S29,49,9,mTOR signaling,β1,NumPy RandomState(42),18,-5 + 15*u,1.479,1.4791752796317361,-1.75e-04
+S29,49,9,mTOR signaling,β2,NumPy RandomState(42),19,-5 + 15*u,-0.632,-0.6315628970293714,-4.37e-04
+S29,49,10,PPAR signaling,β1,NumPy RandomState(42),20,-5 + 15*u,4.178,4.177793420835693,2.07e-04
+S29,49,10,PPAR signaling,β2,NumPy RandomState(42),21,-5 + 15*u,-2.908,-2.9075920902193726,-4.08e-04
+S29,49,11,VEGF signaling,β1,NumPy RandomState(42),22,-5 + 15*u,-0.618,-0.6178302719717275,-1.70e-04
+S29,49,11,VEGF signaling,β2,NumPy RandomState(42),23,-5 + 15*u,0.495,0.4954276494053751,-4.28e-04
+S29,49,12,apoptosis,β1,NumPy RandomState(42),24,-5 + 15*u,1.841,1.8410497632555387,-4.98e-05
+S29,49,12,apoptosis,β2,NumPy RandomState(42),25,-5 + 15*u,6.778,6.777639420895204,3.61e-04
+S29,49,13,p53 signaling,β1,NumPy RandomState(42),26,-5 + 15*u,-2.005,-2.004893267624604,-1.07e-04
+S29,49,13,p53 signaling,β2,NumPy RandomState(42),27,-5 + 15*u,2.714,2.7135165762041744,4.83e-04
+S29,49,14,cell cycle,β1,NumPy RandomState(42),28,-5 + 15*u,3.886,3.886218532930638,-2.19e-04
+S29,49,14,cell cycle,β2,NumPy RandomState(42),29,-5 + 15*u,-4.303,-4.303243809200034,2.44e-04
+S30,50,1,Wnt signaling,β1,NumPy RandomState(42),6,-5 + 15*u,-4.129,-4.128745817477008,-2.54e-04
+S30,50,1,Wnt signaling,β2,NumPy RandomState(42),26,-5 + 15*u,-2.005,-2.004893267624604,-1.07e-04
+S30,50,2,TGF-beta signaling,β1,NumPy RandomState(42),7,-5 + 15*u,7.523,7.992642186624028,-4.70e-01
+S30,50,2,TGF-beta signaling,β2,NumPy RandomState(42),27,-5 + 15*u,2.224,2.7135165762041744,-4.90e-01
+S30,50,3,JAK-STAT signaling,β1,NumPy RandomState(42),8,-5 + 15*u,4.014,4.016725176148132,-2.73e-03
+S30,50,3,JAK-STAT signaling,β2,NumPy RandomState(42),28,-5 + 15*u,3.886,3.886218532930638,-2.19e-04
+S30,50,4,MAPK signaling,β1,NumPy RandomState(42),9,-5 + 15*u,5.616,5.6210886669406825,-5.09e-03
+S30,50,4,MAPK signaling,β2,NumPy RandomState(42),29,-5 + 15*u,-4.303,-4.303243809200034,2.44e-04
+S30,50,5,ECM-receptor interaction,β1,NumPy RandomState(42),10,-5 + 15*u,-4.691,-4.691232585562963,2.33e-04
+S30,50,5,ECM-receptor interaction,β2,NumPy RandomState(42),30,-5 + 15*u,4.113,4.113172778521575,-1.73e-04
+S30,50,6,cytokine-cytokine receptor interaction,β1,NumPy RandomState(42),11,-5 + 15*u,9.549,9.548647782429915,3.52e-04
+S30,50,6,cytokine-cytokine receptor interaction,β2,NumPy RandomState(42),31,-5 + 15*u,-2.442,-2.442138144690627,1.38e-04
+S30,50,7,focal adhesion,β1,NumPy RandomState(42),12,-5 + 15*u,7.487,7.486639612006327,3.60e-04
+S30,50,7,focal adhesion,β2,NumPy RandomState(42),32,-5 + 15*u,-4.024,-4.024226105220807,2.26e-04
+S30,50,8,adherens junction,β1,NumPy RandomState(42),13,-5 + 15*u,-1.815,-1.814913339825858,-8.67e-05
+S30,50,8,adherens junction,β2,NumPy RandomState(42),33,-5 + 15*u,9.233,9.233283058799998,-2.83e-04
+S30,50,9,mTOR signaling,β1,NumPy RandomState(42),14,-5 + 15*u,-2.273,-2.272625491893491,-3.75e-04
+S30,50,9,mTOR signaling,β2,NumPy RandomState(42),34,-5 + 15*u,9.484,9.48448049611839,-4.80e-04
+S30,50,10,PPAR signaling,β1,NumPy RandomState(42),15,-5 + 15*u,-2.249,-2.2489323521984925,-6.76e-05
+S30,50,10,PPAR signaling,β2,NumPy RandomState(42),35,-5 + 15*u,7.126,7.125960221746917,3.98e-05
+S30,50,11,VEGF signaling,β1,NumPy RandomState(42),16,-5 + 15*u,-0.436,-0.4363663556069337,3.66e-04
+S30,50,11,VEGF signaling,β2,NumPy RandomState(42),36,-5 + 15*u,-0.431,-0.43079346239944005,-2.07e-04
+S30,50,12,apoptosis,β1,NumPy RandomState(42),17,-5 + 15*u,4.861,2.871346474483568,1.99e+00
+S30,50,12,apoptosis,β2,NumPy RandomState(42),37,-5 + 15*u,-3.535,-3.534918289904242,-8.17e-05
+S30,50,13,p53 signaling,β1,NumPy RandomState(42),18,-5 + 15*u,1.702,1.4791752796317361,2.23e-01
+S30,50,13,p53 signaling,β2,NumPy RandomState(42),38,-5 + 15*u,5.263,5.2634953976823535,-4.95e-04
+S30,50,14,cell cycle,β1,NumPy RandomState(42),19,-5 + 15*u,-0.632,-0.6315628970293714,-4.37e-04
+S30,50,14,cell cycle,β2,NumPy RandomState(42),39,-5 + 15*u,1.602,1.6022874060940193,-2.87e-04

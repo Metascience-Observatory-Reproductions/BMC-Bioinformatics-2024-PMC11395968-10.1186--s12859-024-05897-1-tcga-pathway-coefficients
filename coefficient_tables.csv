@@ -1,0 +1,147 @@
+table,page,dataset,model,pathways,row,KEGG Pathway,β1,β2,P-value,Correlation
+S14,38,LUNG,exponential,not highly correlated,1,mTOR signaling,6.457,5.295,0.452,-
+S14,38,LUNG,exponential,not highly correlated,2,cell cycle,1.317,1.554,0.001,+
+S15,38,LUNG,Weibull,not highly correlated,1,mTOR signaling,-0.632,-0.322,0.925,+
+S15,38,LUNG,Weibull,not highly correlated,2,cell cycle,13.511,14.122,0.000,+
+S17,40,GBMLGG,exponential,not highly correlated,1,TGF-beta signaling,-0.760,5.686,0.023,+
+S17,40,GBMLGG,exponential,not highly correlated,2,MAPK signaling,-4.410,4.726,0.000,+
+S17,40,GBMLGG,exponential,not highly correlated,3,ECM-receptor interaction,0.488,-14.688,0.112,-
+S17,40,GBMLGG,exponential,not highly correlated,4,adherens junction,-0.101,1.950,0.111,+
+S17,40,GBMLGG,exponential,not highly correlated,5,mTOR signaling,-9.715,-3.191,0.939,+
+S17,40,GBMLGG,exponential,not highly correlated,6,PPAR signaling,-1.538,3.649,0.310,+
+S18,40,GBMLGG,Weibull,not highly correlated,1,TGF-beta signaling,8.314,-23.765,0.121,-
+S18,40,GBMLGG,Weibull,not highly correlated,2,MAPK signaling,-15.629,11.472,0.333,+
+S18,40,GBMLGG,Weibull,not highly correlated,3,ECM-receptor interaction,7.194,-29.352,0.000,-
+S18,40,GBMLGG,Weibull,not highly correlated,4,adherens junction,-10.504,21.876,0.999,+
+S18,40,GBMLGG,Weibull,not highly correlated,5,mTOR signaling,-27.381,-18.946,0.023,+
+S18,40,GBMLGG,Weibull,not highly correlated,6,PPAR signaling,9.467,16.348,0.012,+
+S20,42,SKCM,exponential,not highly correlated,1,cytokine-cytokine receptor interaction,4.580,-8.760,0.255,-
+S20,42,SKCM,exponential,not highly correlated,2,adherens junction,-7.340,6.120,0.293,+
+S20,42,SKCM,exponential,not highly correlated,3,mTOR signaling,1.290,-2.450,0.640,-
+S20,42,SKCM,exponential,not highly correlated,4,PPAR signaling,-5.470,3.670,0.066,+
+S20,42,SKCM,exponential,not highly correlated,5,p53 signaling,9.880,-1.980,0.233,-
+S20,42,SKCM,exponential,not highly correlated,6,cell cycle,-3.020,7.340,0.049,+
+S21,42,SKCM,Weibull,not highly correlated,1,cytokine-cytokine receptor interaction,3.275,7.650,0.722,+
+S21,42,SKCM,Weibull,not highly correlated,2,adherens junction,-8.940,-3.214,0.749,+
+S21,42,SKCM,Weibull,not highly correlated,3,mTOR signaling,5.117,2.588,0.444,-
+S21,42,SKCM,Weibull,not highly correlated,4,PPAR signaling,-1.780,-9.876,0.384,-
+S21,42,SKCM,Weibull,not highly correlated,5,p53 signaling,6.426,4.304,0.021,-
+S21,42,SKCM,Weibull,not highly correlated,6,cell cycle,-0.855,-6.445,0.115,-
+S23,44,BRCA,exponential,not highly correlated,1,MAPK signaling,1.457,-0.568,0.001,-
+S23,44,BRCA,exponential,not highly correlated,2,mTOR signaling,-1.782,1.349,0.612,+
+S23,44,BRCA,exponential,not highly correlated,3,PPAR signaling,2.138,-1.476,0.149,-
+S24,44,BRCA,Weibull,not highly correlated,1,MAPK signaling,-4.361,-8.227,0.722,-
+S24,44,BRCA,Weibull,not highly correlated,2,mTOR signaling,1.283,4.192,0.180,+
+S24,44,BRCA,Weibull,not highly correlated,3,PPAR signaling,-6.529,-2.772,0.048,+
+S26,46,LUNG,exponential,fourteen,1,Wnt signaling,-0.822,-8.169,0.311,-
+S26,46,LUNG,exponential,fourteen,2,TGF-beta signaling,-7.908,-2.572,0.266,+
+S26,46,LUNG,exponential,fourteen,3,JAK-STAT signaling,-5.618,-9.484,0.350,-
+S26,46,LUNG,exponential,fourteen,4,MAPK signaling,-4.505,3.640,0.455,+
+S26,46,LUNG,exponential,fourteen,5,ECM-receptor interaction,-3.159,-6.118,0.553,-
+S26,46,LUNG,exponential,fourteen,6,cytokine-cytokine receptor interaction,1.778,-0.062,0.301,-
+S26,46,LUNG,exponential,fourteen,7,focal adhesion,-7.005,-5.324,0.948,+
+S26,46,LUNG,exponential,fourteen,8,adherens junction,-2.286,-2.199,0.846,+
+S26,46,LUNG,exponential,fourteen,9,mTOR signaling,-1.114,-1.799,0.399,-
+S26,46,LUNG,exponential,fourteen,10,PPAR signaling,-9.303,-7.227,0.001,+
+S26,46,LUNG,exponential,fourteen,11,VEGF signaling,-0.887,4.544,0.612,+
+S26,46,LUNG,exponential,fourteen,12,apoptosis,-7.442,1.627,0.149,+
+S26,46,LUNG,exponential,fourteen,13,p53 signaling,-9.024,4.092,0.021,+
+S26,46,LUNG,exponential,fourteen,14,cell cycle,0.263,-9.322,0.013,-
+S27,47,LUNG,Weibull,fourteen,1,Wnt signaling,-4.170,2.947,0.098,+
+S27,47,LUNG,Weibull,fourteen,2,TGF-beta signaling,-5.930,-0.651,0.128,+
+S27,47,LUNG,Weibull,fourteen,3,JAK-STAT signaling,2.431,-5.037,0.294,-
+S27,47,LUNG,Weibull,fourteen,4,MAPK signaling,-4.649,-9.047,0.352,-
+S27,47,LUNG,Weibull,fourteen,5,ECM-receptor interaction,-5.786,-5.335,0.466,+
+S27,47,LUNG,Weibull,fourteen,6,cytokine-cytokine receptor interaction,-1.860,-5.122,0.367,-
+S27,47,LUNG,Weibull,fourteen,7,focal adhesion,-7.886,0.944,0.850,+
+S27,47,LUNG,Weibull,fourteen,8,adherens junction,2.033,-0.437,0.001,-
+S27,47,LUNG,Weibull,fourteen,9,mTOR signaling,-8.882,3.308,0.337,+
+S27,47,LUNG,Weibull,fourteen,10,PPAR signaling,4.803,-2.917,0.000,-
+S27,47,LUNG,Weibull,fourteen,11,VEGF signaling,1.584,-8.206,0.901,-
+S27,47,LUNG,Weibull,fourteen,12,apoptosis,-7.019,0.699,0.835,+
+S27,47,LUNG,Weibull,fourteen,13,p53 signaling,-9.917,1.412,0.000,+
+S27,47,LUNG,Weibull,fourteen,14,cell cycle,2.232,-1.581,0.000,-
+S29,49,GBMLGG,exponential,fourteen,1,Wnt signaling,5.980,3.980,0.413,+
+S29,49,GBMLGG,exponential,fourteen,2,TGF-beta signaling,-2.660,-2.660,0.538,+
+S29,49,GBMLGG,exponential,fourteen,3,JAK-STAT signaling,-4.129,7.993,0.395,+
+S29,49,GBMLGG,exponential,fourteen,4,MAPK signaling,4.017,5.621,0.462,+
+S29,49,GBMLGG,exponential,fourteen,5,ECM-receptor interaction,-4.691,9.549,0.305,+
+S29,49,GBMLGG,exponential,fourteen,6,cytokine-cytokine receptor interaction,7.487,-1.815,0.255,-
+S29,49,GBMLGG,exponential,fourteen,7,focal adhesion,-2.273,-2.249,0.293,+
+S29,49,GBMLGG,exponential,fourteen,8,adherens junction,-0.436,2.871,0.106,+
+S29,49,GBMLGG,exponential,fourteen,9,mTOR signaling,1.479,-0.632,0.841,-
+S29,49,GBMLGG,exponential,fourteen,10,PPAR signaling,4.178,-2.908,0.233,-
+S29,49,GBMLGG,exponential,fourteen,11,VEGF signaling,-0.618,0.495,0.054,+
+S29,49,GBMLGG,exponential,fourteen,12,apoptosis,1.841,6.778,0.809,+
+S29,49,GBMLGG,exponential,fourteen,13,p53 signaling,-2.005,2.714,0.001,+
+S29,49,GBMLGG,exponential,fourteen,14,cell cycle,3.886,-4.303,0.005,-
+S30,50,GBMLGG,Weibull,fourteen,1,Wnt signaling,-4.129,-2.005,0.175,+
+S30,50,GBMLGG,Weibull,fourteen,2,TGF-beta signaling,7.523,2.224,0.131,-
+S30,50,GBMLGG,Weibull,fourteen,3,JAK-STAT signaling,4.014,3.886,0.870,-
+S30,50,GBMLGG,Weibull,fourteen,4,MAPK signaling,5.616,-4.303,0.982,-
+S30,50,GBMLGG,Weibull,fourteen,5,ECM-receptor interaction,-4.691,4.113,0.042,+
+S30,50,GBMLGG,Weibull,fourteen,6,cytokine-cytokine receptor interaction,9.549,-2.442,0.807,-
+S30,50,GBMLGG,Weibull,fourteen,7,focal adhesion,7.487,-4.024,0.066,-
+S30,50,GBMLGG,Weibull,fourteen,8,adherens junction,-1.815,9.233,0.050,+
+S30,50,GBMLGG,Weibull,fourteen,9,mTOR signaling,-2.273,9.484,0.640,+
+S30,50,GBMLGG,Weibull,fourteen,10,PPAR signaling,-2.249,7.126,0.107,+
+S30,50,GBMLGG,Weibull,fourteen,11,VEGF signaling,-0.436,-0.431,0.115,+
+S30,50,GBMLGG,Weibull,fourteen,12,apoptosis,4.861,-3.535,0.850,-
+S30,50,GBMLGG,Weibull,fourteen,13,p53 signaling,1.702,5.263,0.000,+
+S30,50,GBMLGG,Weibull,fourteen,14,cell cycle,-0.632,1.602,0.012,+
+S32,52,SKCM,exponential,fourteen,1,Wnt signaling,-9.423,-0.829,0.841,+
+S32,52,SKCM,exponential,fourteen,2,TGF-beta signaling,9.145,-5.608,0.712,-
+S32,52,SKCM,exponential,fourteen,3,JAK-STAT signaling,-0.555,1.434,0.466,+
+S32,52,SKCM,exponential,fourteen,4,MAPK signaling,-3.662,4.269,0.414,+
+S32,52,SKCM,exponential,fourteen,5,ECM-receptor interaction,-3.044,-2.057,0.285,+
+S32,52,SKCM,exponential,fourteen,6,cytokine-cytokine receptor interaction,5.405,-1.025,0.982,-
+S32,52,SKCM,exponential,fourteen,7,focal adhesion,-9.532,5.791,0.071,+
+S32,52,SKCM,exponential,fourteen,8,adherens junction,3.027,-2.593,0.087,+
+S32,52,SKCM,exponential,fourteen,9,mTOR signaling,2.084,0.263,0.572,-
+S32,52,SKCM,exponential,fourteen,10,PPAR signaling,8.591,-1.045,0.344,-
+S32,52,SKCM,exponential,fourteen,11,VEGF signaling,0.366,-2.366,0.881,-
+S32,52,SKCM,exponential,fourteen,12,apoptosis,5.955,7.799,0.892,+
+S32,52,SKCM,exponential,fourteen,13,p53 signaling,-2.104,6.835,0.081,+
+S32,52,SKCM,exponential,fourteen,14,cell cycle,-2.685,-2.166,0.601,+
+S33,53,SKCM,Weibull,fourteen,1,Wnt signaling,7.980,-3.712,0.788,-
+S33,53,SKCM,Weibull,fourteen,2,TGF-beta signaling,-9.819,0.638,0.735,+
+S33,53,SKCM,Weibull,fourteen,3,JAK-STAT signaling,7.551,8.269,0.368,+
+S33,53,SKCM,Weibull,fourteen,4,MAPK signaling,8.906,-6.627,0.294,-
+S33,53,SKCM,Weibull,fourteen,5,ECM-receptor interaction,-0.821,-1.952,0.155,-
+S33,53,SKCM,Weibull,fourteen,6,cytokine-cytokine receptor interaction,-2.436,3.798,0.889,+
+S33,53,SKCM,Weibull,fourteen,7,focal adhesion,0.207,-9.596,0.037,-
+S33,53,SKCM,Weibull,fourteen,8,adherens junction,4.441,-3.540,0.089,-
+S33,53,SKCM,Weibull,fourteen,9,mTOR signaling,4.406,-2.768,0.503,-
+S33,53,SKCM,Weibull,fourteen,10,PPAR signaling,1.078,-5.017,0.227,-
+S33,53,SKCM,Weibull,fourteen,11,VEGF signaling,-3.611,-7.866,0.952,-
+S33,53,SKCM,Weibull,fourteen,12,apoptosis,-5.161,6.857,0.912,+
+S33,53,SKCM,Weibull,fourteen,13,p53 signaling,9.431,-0.025,0.055,-
+S33,53,SKCM,Weibull,fourteen,14,cell cycle,9.120,2.504,0.415,-
+S35,55,BRCA,exponential,fourteen,1,Wnt signaling,1.203,2.085,0.914,+
+S35,55,BRCA,exponential,fourteen,2,TGF-beta signaling,1.262,-0.223,0.322,-
+S35,55,BRCA,exponential,fourteen,3,JAK-STAT signaling,-0.469,-3.766,0.214,-
+S35,55,BRCA,exponential,fourteen,4,MAPK signaling,-3.334,2.824,0.215,+
+S35,55,BRCA,exponential,fourteen,5,ECM-receptor interaction,1.576,3.321,0.525,+
+S35,55,BRCA,exponential,fourteen,6,cytokine-cytokine receptor interaction,2.081,-2.169,0.140,-
+S35,55,BRCA,exponential,fourteen,7,focal adhesion,0.410,-3.020,0.495,-
+S35,55,BRCA,exponential,fourteen,8,adherens junction,-0.172,0.858,0.000,+
+S35,55,BRCA,exponential,fourteen,9,mTOR signaling,-3.423,2.472,0.485,+
+S35,55,BRCA,exponential,fourteen,10,PPAR signaling,3.149,-2.713,0.380,-
+S35,55,BRCA,exponential,fourteen,11,VEGF signaling,0.076,-3.993,0.139,-
+S35,55,BRCA,exponential,fourteen,12,apoptosis,-0.766,-2.749,0.285,-
+S35,55,BRCA,exponential,fourteen,13,p53 signaling,2.221,3.218,0.153,+
+S35,55,BRCA,exponential,fourteen,14,cell cycle,3.713,1.286,0.756,-
+S36,56,BRCA,Weibull,fourteen,1,Wnt signaling,2.864,0.022,0.801,-
+S36,56,BRCA,Weibull,fourteen,2,TGF-beta signaling,-2.781,-1.285,0.226,+
+S36,56,BRCA,Weibull,fourteen,3,JAK-STAT signaling,2.099,2.632,0.099,+
+S36,56,BRCA,Weibull,fourteen,4,MAPK signaling,0.959,-2.830,0.074,-
+S36,56,BRCA,Weibull,fourteen,5,ECM-receptor interaction,3.487,-2.008,0.053,-
+S36,56,BRCA,Weibull,fourteen,6,cytokine-cytokine receptor interaction,2.967,0.085,0.169,-
+S36,56,BRCA,Weibull,fourteen,7,focal adhesion,-0.807,-2.211,0.020,-
+S36,56,BRCA,Weibull,fourteen,8,adherens junction,-2.058,1.948,0.085,+
+S36,56,BRCA,Weibull,fourteen,9,mTOR signaling,2.515,0.757,0.539,-
+S36,56,BRCA,Weibull,fourteen,10,PPAR signaling,1.547,3.135,0.028,+
+S36,56,BRCA,Weibull,fourteen,11,VEGF signaling,2.597,-3.164,0.078,-
+S36,56,BRCA,Weibull,fourteen,12,apoptosis,-1.967,-3.893,0.215,-
+S36,56,BRCA,Weibull,fourteen,13,p53 signaling,-2.217,-1.903,0.885,+
+S36,56,BRCA,Weibull,fourteen,14,cell cycle,3.422,3.247,0.352,-
