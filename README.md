@@ -9,9 +9,10 @@
   rnorm(300, 0, 5)`, read row by row.
 - The tables present these numbers as the fitted coefficients of the frailty prediction models
   for the TCGA cohorts. The paper does not say they were simulated.
-- With the authors' own published code and LUNG data, the Cox model of Table S25 is reproduced
-  exactly (14 of 14 coefficients and p-values), but the frailty-model fit gives none of the 28
-  printed β values of Tables S26 or S27.
+- With the authors' LUNG data, a Cox model with the fourteen pathways (the authors' `coxph` call,
+  fitted to all 306 patients) reproduces the Cox1 column of Table S25 exactly (14 of 14
+  coefficients and p-values), but the frailty-model fit from the authors' code gives none of the
+  28 printed β values of Tables S26 or S27.
 - Table S30 reuses the same draws as Table S29, read in a different order; six of its cells
   differ from the draw at their position.
 
@@ -114,9 +115,10 @@ on the following dataset ID from UCSC Xena Browser". The article also states: "T
 this study is available at https://github.com/1LinBo/Survival/tree/main."
 
 Additional file 1 also has simulation studies (sections "Simulation: The Impact of Censoring",
-"Simulation Setting", "Simulation: Comparison with Regression"), which describe simulated
-covariates, frailties and survival times for testing the likelihood-ratio test and parameter
-estimation. They do not refer to the TCGA prediction models of Tables S13-S36. The authors'
+"Likelihood Ratio Test (Null Distribution)", "Likelihood Ratio Test (Power)", "Performance of
+The Parameter Estimation", "Simulation: Comparison with Regression"), which describe simulated
+covariates, frailties and survival times for testing the likelihood-ratio test, parameter
+estimation and the comparison with regression models. They do not refer to the TCGA prediction models of Tables S13-S36. The authors'
 repository contains R and SAS code; its R scripts use `set.seed(111)` and `runif(-1, 1)`
 starting values, its SAS simulation code uses `UNIFORM(0)`, and none of its files calls NumPy,
 seed 42 or seed 12.
@@ -246,10 +248,12 @@ The seed-42 stream is restarted for the GBMLGG tables, so S29 and S30 share draw
 
 ## Supporting observations (`python checks.py`)
 
-1. **The authors' data reproduce Table S25 but not Tables S26 and S27.** `refit_lung.R` runs the
-   authors' likelihoods, training split and random restarts on `LUNG.txt` from their repository
-   (306 patients). The 14-pathway Cox model gives 14 of 14 printed Table S25 "Cox1" coefficients
-   and p-values to 3 decimals, so the file holds the data behind the LUNG tables. The
+1. **The authors' data reproduce the Cox1 column of Table S25 but not Tables S26 and S27.**
+   `refit_lung.R` runs the authors' likelihoods, training split and random restarts on `LUNG.txt`
+   from their repository (306 patients). The 14-pathway Cox model, fitted to all 306 patients
+   (the authors' `Cox1-predict.R` fits it to the 65% training split instead, which does not give
+   the printed values), gives 14 of 14 printed Table S25 "Cox1" coefficients and p-values to 3
+   decimals, so the file holds the data behind the LUNG tables. The
    exponential and Weibull frailty fits give 0 of 28 printed β values for S26 and 0 of 28 for
    S27 (median difference 6.00 and 5.25). The refit's baseline and frailty parameters run to
    extreme values (`refit_lung.R` prints θ above 10^180 for both models), against printed

@@ -1,4 +1,4 @@
-# Refit the LUNG models of Tables S25-S27 with the authors' own code and data.
+# Refit the LUNG models of Tables S25 (Cox1 column) to S27 with the authors' own code and data.
 #
 # Needs LUNG.txt from the authors' code repository (linked in the article:
 # https://github.com/1LinBo/Survival/tree/main). Download it into the folder given as the
